@@ -28,5 +28,4 @@ Notes: edge and corner tiles are simple darkened borders, not seamless autotile 
 | drift_or_patch | tiles/drift_or_patch.png | grass patch |
 | corner_in | tiles/corner_in.png | inner corner |
 
-Rebuild: node scripts/tiles-family-gen.mjs forest
 Deterministic: each tile's seed comes from its name, so reruns give the same output.
